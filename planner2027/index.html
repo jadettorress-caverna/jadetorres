@@ -2,126 +2,662 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Planner de Negócio Digital 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner para Mentoras 2027 · Jade Torres</title>
+<meta name="description" content="Um dia que vai valer por todo o seu 2027. 14 aulas gravadas e o Planner de Negócio Digital 2027 para tirar o seu projeto digital da bagunça de ideias. R$27.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  /* Trocar aqui os dois links */
-  --tinta:#141414; --texto:#3A3122; --ouro:#C9A84C; --creme:#EDEAE3;
+/* Versão 2 do rascunho: topo com a foto da Jade, sombra suave na foto e botão com brilho (inspiração na página da Diandra, visual da Caverna). */
+:root {
+  --bg-base: #0A0A08;
+  --bg-2: #111108;
+  --gold: #C9A84C;
+  --gold-light: #E8C96A;
+  --gold-dark: #8B6914;
+  --white: #F5F0E8;
+  --white-dim: rgba(245,240,232,0.75);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Montserrat', 'Segoe UI', sans-serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  min-height:100vh;
-  background:radial-gradient(ellipse at 50% 20%,#E2C878 0%,#C9A84C 55%,#B08F38 100%) fixed;
-  background-color:#C9A84C;
-  color:var(--texto);
-  font:400 19px/1.55 "Instrument Sans",sans-serif;
-}
-main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
-.rotulo{font:600 13px/1 "Instrument Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta);text-align:center}
-h1{font:400 clamp(40px,9vw,64px)/1.05 "Instrument Serif",serif;color:var(--tinta);text-align:center;margin:18px 0 14px}
-h1 em{font-style:italic}
-.linha-ouro{width:56px;height:2px;background:var(--tinta);margin:0 auto 22px}
-.intro{text-align:center;font-size:20px;color:var(--texto);margin-bottom:34px}
-.intro strong{color:var(--tinta)}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg-base); color: var(--white); font-family: var(--font-body); font-weight: 300; }
+.aviso-rascunho { text-align: center; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--bg-base); background: var(--gold); padding: 6px 16px; font-weight: 600; }
 
-.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#161616;box-shadow:0 18px 40px rgba(58,49,34,.35)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* Barra do topo */
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 24px; border-bottom: 1px solid rgba(201,168,76,0.18); background: var(--bg-2); }
+.marca { font-family: var(--font-display); font-size: 15px; letter-spacing: 4px; text-transform: uppercase; line-height: 1.2; }
+.marca small { display: block; font-family: var(--font-body); font-size: 10px; letter-spacing: 3px; color: var(--gold); }
+.barra-btn { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--bg-base); background: var(--white); text-decoration: none; padding: 10px 16px; border-radius: 999px; white-space: nowrap; }
+
+/* Topo com foto */
+.topo { display: grid; grid-template-columns: 1.05fr 1fr; min-height: 640px; }
+.texto { padding: 56px 40px 56px max(24px, calc((100vw - 1160px) / 2)); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.badge { display: inline-block; border: 1px solid rgba(201,168,76,0.5); background: rgba(201,168,76,0.08); color: var(--gold);
+  font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; padding: 8px 16px; border-radius: 999px; margin-bottom: 22px; }
+.slogan { font-family: var(--font-display); font-style: italic; color: var(--gold); font-size: 22px; margin: 0 0 8px; }
+h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 4.6vw, 58px); line-height: 1.08; margin: 0 0 14px; }
+h1 em { font-style: italic; color: var(--gold); }
+.complemento { font-family: var(--font-display); font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; margin: 0 0 22px; }
+.complemento b { font-weight: 600; color: var(--gold); }
+.sub { font-size: 17px; line-height: 1.65; color: var(--white-dim); margin: 0 0 22px; max-width: 560px; }
+.sub strong { color: var(--white); font-weight: 400; }
+.checks { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: var(--white-dim); }
+.checks li::before { content: "✓"; color: var(--gold); font-weight: 700; margin-right: 10px; }
+.checks b { color: var(--white); font-weight: 600; }
+
+/* Botão com brilho */
+.cta { position: relative; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: var(--bg-base);
+  background: linear-gradient(180deg, var(--gold-light) 0%, var(--gold) 55%, #B08F38 100%);
+  padding: 16px 26px 16px 18px; border-radius: 999px; font-weight: 700; font-size: 16px;
+  box-shadow: 0 0 0 1px rgba(232,201,106,.6), 0 12px 36px rgba(201,168,76,.45), inset 0 1px 0 rgba(255,255,255,.55);
+  overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.cta::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent); animation: brilho 3.2s ease-in-out infinite; }
+@keyframes brilho { 0%, 55% { left: -60%; } 100% { left: 130%; } }
+.cta:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(232,201,106,.8), 0 16px 44px rgba(201,168,76,.6), inset 0 1px 0 rgba(255,255,255,.55); }
+.cta:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
+.cta .ponto { width: 26px; height: 26px; border-radius: 50%; background: var(--bg-base); display: grid; place-items: center; flex: none; }
+.cta .ponto::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold-light); box-shadow: 0 0 8px var(--gold-light); }
+.cta .preco { border-left: 1px solid rgba(10,10,8,.3); padding-left: 14px; font-size: 14px; letter-spacing: .02em; }
+.info { margin-top: 16px; font-size: 14px; color: var(--white-dim); }
+
+/* Foto com sombra que se mistura ao fundo */
+.foto { position: relative; overflow: hidden; }
+.foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+.foto::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--bg-base) 0%, rgba(10,10,8,.55) 18%, rgba(10,10,8,0) 45%),
+    linear-gradient(0deg, var(--bg-base) 0%, rgba(10,10,8,0) 30%),
+    linear-gradient(180deg, rgba(10,10,8,.35) 0%, rgba(10,10,8,0) 20%); }
+.trocar { position: absolute; right: 14px; bottom: 14px; z-index: 2; display: flex; gap: 6px; }
+.trocar button { font: inherit; font-size: 12px; font-weight: 600; color: var(--white); background: rgba(10,10,8,.7); border: 1px solid var(--gold); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.trocar button.ativo { background: var(--gold); color: var(--bg-base); }
+.trocar button:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+
+/* Cenário: antes e hoje (como o bloco de cenário da Diandra, logo depois do topo) */
+.cenario { background: var(--bg-2); padding: 110px 20px; border-top: 1px solid rgba(201,168,76,0.18); }
+.cenario .col { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+.cenario p { margin: 0; font-size: 18px; line-height: 1.7; color: var(--white-dim); }
+.cenario .grupo { display: flex; flex-direction: column; gap: 14px; }
+.cenario p b { color: var(--white); font-weight: 400; }
+.cenario .marco { display: block; font-size: 20px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 12px; }
+.cenario .forte { font-family: var(--font-display); font-size: clamp(28px, 4.4vw, 40px); line-height: 1.2; color: var(--white); font-weight: 400; }
+.cenario .forte em { font-style: italic; color: var(--gold); }
+/* O problema */
+.problema { background: var(--bg-2); border-top: 1px solid rgba(201,168,76,0.18); padding: 96px 20px; text-align: center; }
+.problema .label { font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; font-weight: 600; }
+.problema h2 { font-family: var(--font-display); font-weight: 300; font-size: clamp(32px, 5vw, 50px); line-height: 1.15; margin: 0 auto 36px; max-width: 760px; }
+.problema h2 em { font-style: italic; color: var(--gold); }
+.problema h2 strong { font-weight: 700; }
+.problema .lista { font-size: 19px; line-height: 1.75; color: var(--white-dim); margin: 0 auto 36px; max-width: 470px; }
+.problema .lista span { display: inline-block; white-space: nowrap; }
+.problema .virada { font-family: var(--font-display); font-size: clamp(24px, 3.4vw, 32px); line-height: 1.35; margin: 0; }
+.problema .virada b { color: var(--gold); font-weight: 600; }
+/* Teste de fundo do problema: escuro, amarelo ou bege (a letra muda junto) */
+.problema { position: relative; transition: background .3s, color .3s; }
+.problema.amarelo { background: var(--amarelo, #E8C96A); color: #1E1A10; border-top-color: #C9A84C; }
+.problema.amarelo { --destaque: #5C1A1A; }
+.problema.amarelo h2 em, .problema.amarelo .virada b, .problema.amarelo .label { color: var(--destaque); }
+.teste-destaque { display: none; }
+.problema.amarelo .teste-destaque { display: flex; }
+.problema.amarelo .lista { color: rgba(15,12,6,.85); }
+.problema.amarelo { color: #0F0C06; }
+.problema.bege { background: #EFE4D2; color: #2A2116; border-top-color: #D9C7A8; }
+.problema.bege h2 em, .problema.bege .virada b, .problema.bege .label { color: #8B6914; }
+.problema.bege .lista { color: rgba(42,33,22,.78); }
+.testes { position: absolute; top: 16px; right: 16px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.teste-fundo, .teste-destaque { display: flex; gap: 6px; align-items: center; }
+.teste-destaque span { font-size: 11px; color: rgba(30,26,16,.7); }
+.teste-fundo button, .teste-destaque button { font: inherit; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 6px 12px; cursor: pointer; border: 1px solid #C9A84C; background: rgba(10,10,8,.7); color: #F5F0E8; }
+.teste-fundo button.ativo, .teste-destaque button.ativo { background: #C9A84C; color: #0A0A08; }
+.teste-fundo button:focus-visible { outline: 2px solid #5C1A1A; outline-offset: 2px; }
+@media (max-width: 600px) { .testes { position: static; align-items: center; margin-bottom: 24px; } }
+/* Bloco amarelo longo: "antes e hoje" + "Você tem autoridade", na mesma cor (como o bloco do cenário da Diandra) */
+.bloco-amarelo { background: var(--amarelo); color: #0F0C06; }
+.bloco-amarelo .cenario, .bloco-amarelo .problema { background: transparent; border-top: 0; }
+.bloco-amarelo .cenario { padding-bottom: 40px; }
+.bloco-amarelo .problema { padding-top: 40px; }
+.bloco-amarelo .cenario p { color: rgba(15,12,6,.85); }
+.bloco-amarelo .cenario p b { color: #0A0A08; font-weight: 600; }
+.bloco-amarelo .cenario .marco { color: #0A0A08; }
+.bloco-amarelo .cenario .forte { color: #0A0A08; }
+.bloco-amarelo .cenario .forte em { color: #0A0A08; font-weight: 600; }
+/* Teste da abertura do bloco amarelo: com aspa ou só aproximar */
+.aspa { display: none; font-family: var(--font-display); font-size: 140px; line-height: .6; color: #6B4E0E; height: 56px; margin-bottom: -44px; }
+.cenario.com-aspa .aspa { display: block; }
+.claquete { width: 54px; height: 47px; color: #6B4E0E; display: block; margin-bottom: -28px; }
+.cenario.centro .claquete { margin-left: auto; margin-right: auto; }
+.claquete-sep { margin: 0 auto 28px; }
+.cenario.com-aspa { padding-top: 40px; }
+.cenario.proximo { padding-top: 56px; }
+.cenario.centro .col { text-align: center; align-items: center; }
+
+.cenario { position: relative; }
+.teste-aspa { position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.teste-aspa button { font: inherit; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 6px 12px; cursor: pointer; border: 1px solid #0A0A08; background: transparent; color: #0A0A08; }
+.teste-aspa button.ativo { background: #0A0A08; color: #F5F0E8; }
+/* Mecanismo: a ordem errada x a ordem das 12 Semanas no Ar (inspirado no "mecanismo" da Diandra + jornada da proposta do programa) */
+.mecanismo { background: var(--bg-base); padding: 96px 20px; text-align: center; }
+.mecanismo .col { max-width: 880px; margin: 0 auto; }
+.mecanismo h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(32px, 5vw, 50px); line-height: 1.15; margin: 0 auto 20px; max-width: 720px; }
+.mecanismo h2 em { font-style: italic; color: var(--gold); }
+.mecanismo .lead { font-size: 18px; line-height: 1.7; color: var(--white-dim); max-width: 600px; margin: 0 auto 48px; }
+.mecanismo .lead b { color: var(--white); font-weight: 400; }
+.ordens { max-width: 440px; margin: 0 auto; text-align: center; }
+.ordem .cab { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; margin-bottom: 14px; color: var(--white-dim); }
+.ordem .cab.certa { color: var(--gold); }
+.barras { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.barra-o { border-radius: 6px; padding: 12px 14px; font-size: 15px; font-weight: 500; }
+.errada .barra-o { background: rgba(201,168,76,.07); color: var(--gold); border: 1px dashed rgba(201,168,76,.45); display: flex; align-items: center; justify-content: center; gap: 10px;
+  opacity: 0; transform: translateY(-42px); transition: opacity .5s ease, transform .7s cubic-bezier(.34,1.56,.64,1); }
+.errada .barra-o::before { content: "✕"; color: #E0483E; font-weight: 700; font-size: 14px; }
+.errada.visivel .barra-o { opacity: 1; transform: none; }
+.errada.visivel .barra-o:nth-child(2) { transition-delay: .5s; } .errada.visivel .barra-o:nth-child(3) { transition-delay: 1s; } .errada.visivel .barra-o:nth-child(4) { transition-delay: 1.5s; }
+.cab .x-verm { color: #E0483E; font-weight: 700; }
+.errada.amarelo .barra-o { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 45%, #C9A84C 100%); color: #0A0A08; border: 0; font-weight: 600; box-shadow: 0 6px 18px rgba(201,168,76,.25); }
+.errada.amarelo .barra-o::before { color: #C0261C; }
+@media (prefers-reduced-motion: reduce) { .errada .barra-o { opacity: 1; transform: none; transition: none; } }
+.errada .barras { max-width: 300px; margin: 0 auto; }
+.errada .barra-o:nth-child(1) { width: 100%; } .errada .barra-o:nth-child(2) { width: 86%; } .errada .barra-o:nth-child(3) { width: 72%; } .errada .barra-o:nth-child(4) { width: 60%; }
+.mecanismo .ouro { color: var(--gold); }
+.certa-l .barra-o { width: 100%; color: #F5F0E8; text-align: left; display: flex; flex-direction: column; gap: 2px; }
+.certa-l .barra-o small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .75; font-weight: 600; }
+.certa-l .az { background: linear-gradient(90deg, #1F3A5F, #2C5282); }
+.certa-l .vm { background: linear-gradient(90deg, #6B1A1A, #8E2424); }
+.certa-l .virada-o { font-family: var(--font-display); font-style: italic; color: var(--gold); font-size: 19px; padding: 4px 0; }
+/* Linha do tempo das 12 etapas (desenho da proposta do programa, nas cores do workshop) */
+.ensino-cab { margin: 64px 0 28px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; color: var(--gold); }
+.trilha-linha { position: relative; max-width: 900px; margin: 0 auto; text-align: left; }
+.trilha-linha::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px;
+  background: linear-gradient(#3D6B8C 0%, #3D6B8C 45%, #A8443A 55%, #A8443A 88%, var(--gold) 100%); opacity: .7; }
+.parada { position: relative; display: grid; grid-template-columns: 1fr 56px 1fr; align-items: center; margin-bottom: 36px; }
+.parada .no { grid-column: 2; grid-row: 1; justify-self: center; width: 22px; height: 22px; border-radius: 50%; border: 2px solid; background: var(--bg-base); z-index: 1; }
+.parada.az .no { border-color: #3D6B8C; background: #3D6B8C; }
+.parada.vm .no { border-color: #A8443A; background: #A8443A; }
+.parada.chegada .no { border-color: var(--gold); background: var(--gold); box-shadow: 0 0 0 6px rgba(201,168,76,.18); }
+.parada .cartao { grid-row: 1; background: #F5F0E8; color: #1E1A10; border-radius: 14px; padding: 20px 22px; box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+.parada.esq .cartao { grid-column: 1; } .parada.dir .cartao { grid-column: 3; }
+.parada.az .cartao { border-top: 4px solid #3D6B8C; } .parada.vm .cartao { border-top: 4px solid #A8443A; }
+.parada.chegada .cartao { border-top: 4px solid var(--gold); background: #EDD27A; }
+.cartao .qual { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; }
+.az .cartao .qual { color: #3D6B8C; } .vm .cartao .qual { color: #A8443A; } .chegada .cartao .qual { color: #6B4E0E; }
+.cartao h3 { font-family: var(--font-display); font-weight: 600; font-size: 24px; line-height: 1.15; margin: 6px 0 6px; }
+.cartao p { font-size: 15px; line-height: 1.55; color: rgba(30,26,16,.75); margin: 0; }
+.parada.troca { display: block; text-align: center; }
+.virada-t { display: inline-block; position: relative; z-index: 1; background: var(--bg-base); padding: 6px 16px; font-family: var(--font-display); font-style: italic; font-size: 20px; color: var(--white-dim); }
+.virada-t b { color: #D9796E; font-weight: 600; }
+@media (max-width: 760px) {
+  .trilha-linha::before { left: 11px; }
+  .parada { grid-template-columns: 22px 1fr; column-gap: 16px; margin-bottom: 24px; }
+  .parada .no { grid-column: 1; align-self: start; margin-top: 22px; }
+  .parada.esq .cartao, .parada.dir .cartao { grid-column: 2; }
+  .parada.troca { text-align: left; padding-left: 26px; }
+}
+/* Tudo em dourado: no workshop não aparece a divisão Trilha Azul / Vermelha (isso é da proposta do programa) */
+.trilha-linha::before { background: var(--gold); opacity: .18; }
+.parada.az .no, .parada.vm .no, .parada.chegada .no { border-color: var(--gold); background: var(--bg-base); box-shadow: none; transition: background .4s ease, box-shadow .4s ease, transform .4s cubic-bezier(.34,1.56,.64,1); }
+.parada .no.acesa { background: var(--gold) !important; box-shadow: 0 0 0 6px rgba(201,168,76,.18), 0 0 18px rgba(232,201,106,.7) !important; transform: scale(1.15); }
+.trilha-fill { position: absolute; left: 50%; top: 0; width: 2px; margin-left: -1px; height: 0; background: linear-gradient(180deg, var(--gold), var(--gold-light)); box-shadow: 0 0 10px rgba(232,201,106,.6); z-index: 0; }
+@media (max-width: 760px) { .trilha-fill { left: 11px; } }
+.parada.az .cartao, .parada.vm .cartao { border-top-color: var(--gold); }
+.az .cartao .qual, .vm .cartao .qual { color: #8B6914; }
+.virada-t b { color: var(--gold); }
+.mecanismo .fecho { font-size: 18px; line-height: 1.7; color: var(--white-dim); max-width: 600px; margin: 48px auto 0; }
+.mecanismo .fecho b { color: var(--white); font-weight: 400; }
+@media (max-width: 760px) { .ordens { grid-template-columns: 1fr; gap: 40px; } }
+/* Resultados das mentoradas (intenção dos "resultados" da Diandra, com as alunas da Jade) */
+.resultados { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%); color: #0F0C06; padding: 88px 0 72px; text-align: center; }
+.resultados .rotulo { font-size: 12px; letter-spacing: .25em; text-transform: uppercase; font-weight: 600; margin: 0 0 14px; color: #3F2E10; }
+.resultados h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; margin: 0 20px 40px; }
+.resultados h2 em { font-style: italic; font-weight: 600; }
+.faixa-alunas { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px max(20px, calc((100vw - 1100px) / 2)) 18px; }
+.aluna { flex: none; width: 220px; margin: 0; scroll-snap-align: center; background: #0A0A08; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 30px rgba(63,46,16,.35); text-align: left; }
+.aluna img { width: 100%; height: 270px; object-fit: cover; display: block; }
+.aluna figcaption { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
+.aluna .quem { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.aluna .fez { font-family: var(--font-display); font-size: 19px; line-height: 1.25; color: #F5F0E8; }
+.aluna .fez b { color: var(--gold); font-weight: 600; }
+.resultados .dica { font-size: 13px; margin: 6px 0 0; color: #3F2E10; }
+/* O que você vai construir: 3 pilares numerados (intenção do bloco da Diandra, palavras da Jade) */
+.construir { background: var(--bg-base); padding: 64px 20px 40px; }
+.construir h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; text-align: center; margin: 0 auto 28px; max-width: 760px; }
+.construir h2 em { font-style: italic; color: var(--gold); }
+.construir h2 + .pilar { padding-top: 24px; }
+.pilar { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 130px 260px 1fr; gap: 32px; align-items: center; padding: 48px 0; border-top: 1px solid rgba(201,168,76,.2); }
+.pilar-num { font-family: var(--font-display); font-variant-numeric: lining-nums; font-size: 96px; line-height: 1; color: var(--gold); text-shadow: 0 0 28px rgba(201,168,76,.45); text-align: center; }
+.pilar-img { height: 170px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(201,168,76,.35); }
+.pilar-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pilar-img img.clara { filter: brightness(.82) contrast(1.05); }
+.pilar-img.vazio { display: grid; place-items: center; text-align: center; font-size: 13px; color: rgba(245,240,232,.45); border-style: dashed; }
+.pilar-txt h3 { font-family: var(--font-display); font-weight: 600; font-size: 30px; color: var(--gold); margin: 0 0 8px; }
+.pilar-txt .sai { font-size: 17px; line-height: 1.6; color: var(--white-dim); margin: 0 0 12px; }
+.pilar-txt .sai b { color: var(--white); font-weight: 400; }
+.pilar-txt ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: var(--white-dim); }
+.pilar-txt li::marker { color: var(--gold); }
+@media (max-width: 860px) {
+  .pilar { grid-template-columns: 1fr; gap: 18px; text-align: left; padding: 40px 0; }
+  .pilar-num { font-size: 72px; text-align: left; }
+  .pilar-img { height: 200px; }
+}
+.proxima { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; text-align: center; color: rgba(245,240,232,0.45); font-size: 14px; }
+
+@media (max-width: 860px) {
+  .topo { grid-template-columns: 1fr; }
+  .foto { order: -1; height: 420px; }
+  .foto::after { background: linear-gradient(0deg, var(--bg-base) 0%, rgba(10,10,8,.6) 22%, rgba(10,10,8,0) 55%); }
+  .texto { padding: 0 20px 48px; margin-top: -60px; position: relative; z-index: 1; align-items: center; text-align: center; }
+  .checks { align-items: flex-start; text-align: left; }
+  .cta { width: 100%; justify-content: center; }
+  .barra-btn span { display: none; }
+  .barra { padding: 12px 16px; }
+  .marca { font-size: 13px; letter-spacing: 2px; }
+  .marca small { letter-spacing: 2px; }
+  .barra-btn { padding: 9px 12px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) { .cta::after { animation: none; } }
+/* Cronograma do sábado (fundo amarelo, alterna com o bloco escuro dos pilares) */
+.cronograma { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%); color: #0F0C06; padding: 80px 20px 72px; text-align: center; }
+.cronograma h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; margin: 0 0 6px; }
+.cronograma .quando { font-size: 13px; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: #3F2E10; margin: 0 0 36px; }
+.agenda { max-width: 640px; margin: 0 auto; list-style: none; padding: 0; text-align: left; }
+.agenda li { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: baseline; padding: 18px 4px; border-top: 1px solid rgba(15,12,6,.22); }
+.agenda li:last-child { border-bottom: 1px solid rgba(15,12,6,.22); }
+.agenda .hora { font-family: var(--font-display); font-variant-numeric: lining-nums; font-size: 24px; font-weight: 600; color: #0A0A08; white-space: nowrap; }
+.agenda .oque { font-family: var(--font-display); font-size: 24px; line-height: 1.25; color: #0A0A08; }
+.agenda .oque small { display: block; font-family: var(--font-body); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: #3F2E10; margin-bottom: 2px; }
+.agenda li.pausa .hora, .agenda li.pausa .oque { font-size: 19px; color: rgba(15,12,6,.6); font-style: italic; }
+@media (max-width: 600px) {
+  .agenda li { grid-template-columns: 1fr; gap: 2px; padding: 16px 4px; }
+  .agenda .hora { font-size: 20px; }
+}
+/* Depoimentos em print (fundo escuro, carrossel de arrastar) */
+.prints { background: var(--bg-base); padding: 80px 0 72px; text-align: center; }
+.prints h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; margin: 0 20px 36px; }
+.prints h2 em { font-style: italic; color: var(--gold); }
+.faixa-prints { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; align-items: flex-start; scrollbar-color: var(--gold) transparent; }
+.faixa-prints .slide { flex: 0 0 auto; width: 300px; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: center; }
+.faixa-prints img { width: 100%; height: auto; background: #fff; border-radius: 14px; border: 1px solid rgba(201,168,76,.45); box-shadow: 0 10px 28px rgba(0,0,0,.45); display: block; }
+.prints .dica { font-size: 13px; color: var(--white-dim); margin: 8px 0 0; }
+@media (max-width: 600px) { .faixa-prints .slide { width: 78vw; } }
+/* Caixa da oferta (fundo amarelo, cartão escuro) */
+.oferta { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%); padding: 80px 20px; }
+.oferta-card { max-width: 560px; margin: 0 auto 28px; background: #0A0A08; color: var(--white); border-radius: 22px; padding: 40px 34px 34px; text-align: center; box-shadow: 0 24px 60px rgba(60,40,5,.45); border: 1px solid rgba(201,168,76,.5); }
+.oferta-card .nome { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 14px; }
+.oferta-card h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(28px, 4vw, 38px); line-height: 1.15; margin: 0 0 26px; }
+.oferta-card h2 em { font-style: italic; color: var(--gold); }
+.oferta-card .checks { text-align: left; font-size: 15.5px; line-height: 1.45; gap: 12px; margin: 0 0 30px; }
+.oferta-card .checks li { display: flex; gap: 10px; }
+.oferta-card .checks li::before { margin-right: 0; }
+.oferta-card .rotulo-preco { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--white-dim); margin: 0; }
+.oferta-card .valor { font-family: var(--font-display); font-variant-numeric: lining-nums; font-size: 76px; line-height: 1; color: var(--gold); margin: 6px 0 24px; text-shadow: 0 0 30px rgba(201,168,76,.35); }
+.oferta-card .valor small { font-size: 30px; vertical-align: 26px; margin-right: 4px; }
+.oferta-card.destaque { border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(10,10,8,.12), 0 24px 60px rgba(60,40,5,.5); }
+.oferta-card .gravacao { margin: 26px 0 0; padding-top: 20px; border-top: 1px solid rgba(201,168,76,.25); font-size: 14.5px; line-height: 1.55; color: var(--white-dim); }
+.oferta-card .gravacao b { color: var(--white); font-weight: 600; }
+.resultados > .claquete, .cronograma > .claquete, .oferta > .claquete { margin: 0 auto 52px; }
+.resultados, .cronograma, .oferta { padding-top: 40px !important; }
+/* Quem é a Jade (fundo escuro, foto + texto; texto aprovado da proposta do programa) */
+section.quem { background: var(--bg-base); padding: 88px 20px; }
+.quem-wrap { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: center; }
+.quem-foto img { width: 100%; height: auto; aspect-ratio: 1080 / 1460; object-fit: cover; object-position: top; border-radius: 16px; border: 1px solid rgba(201,168,76,.45); box-shadow: 0 20px 50px rgba(0,0,0,.5); display: block; }
+section.quem .etiqueta { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 10px; }
+section.quem h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(32px, 4.6vw, 46px); line-height: 1.1; margin: 0 0 12px; }
+section.quem h2 em { font-style: italic; color: var(--gold); }
+section.quem .lead { font-family: var(--font-display); font-size: 22px; line-height: 1.35; color: var(--white); margin: 0 0 18px; }
+section.quem p { font-size: 15.5px; line-height: 1.7; color: var(--white-dim); margin: 0 0 14px; }
+section.quem p b { color: var(--white); font-weight: 600; }
+section.quem .frase { font-family: var(--font-display); font-style: italic; font-size: 24px; line-height: 1.35; color: var(--gold); margin: 22px 0 0; padding-left: 18px; border-left: 2px solid var(--gold); }
+@media (max-width: 860px) { .quem-wrap { grid-template-columns: 1fr; gap: 32px; } .quem-foto img { max-width: 420px; margin: 0 auto; } }
+.leva-oferta { text-align: center; padding: 36px 20px 8px; }
+html { scroll-behavior: smooth; }
+.parada .cartao h3 .ouro-forte { color: #8A6410; font-weight: 700; }
+/* Garantia (fundo amarelo, cartão escuro com escudo) */
+.garantia { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%); padding: 72px 20px; }
+.garantia-card { max-width: 560px; margin: 0 auto; background: #0A0A08; color: var(--white); border-radius: 22px; padding: 40px 34px; text-align: center; border: 1px solid rgba(201,168,76,.5); box-shadow: 0 24px 60px rgba(60,40,5,.45); }
+.garantia .escudo { width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center; background: rgba(201,168,76,.12); box-shadow: 0 0 0 8px rgba(201,168,76,.06); color: var(--gold); }
+.garantia h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(28px, 4vw, 36px); margin: 0 0 14px; }
+.garantia h2 em { font-style: italic; color: var(--gold); }
+.garantia p { font-size: 16px; line-height: 1.7; color: var(--white-dim); margin: 0; }
+.garantia p b { color: var(--white); font-weight: 600; }
+/* Perguntas frequentes (fundo escuro, abre e fecha) */
+.faq { background: var(--bg-base); padding: 80px 20px; }
+.faq h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 44px); text-align: center; margin: 0 0 36px; }
+.faq h2 em { font-style: italic; color: var(--gold); }
+.faq-lista { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.faq details { background: #15140F; border: 1px solid rgba(201,168,76,.28); border-radius: 14px; padding: 0 20px; }
+.faq details[open] { border-color: rgba(201,168,76,.6); }
+.faq summary { list-style: none; cursor: pointer; padding: 18px 28px 18px 0; position: relative; font-size: 16px; font-weight: 600; color: var(--white); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 22px; font-weight: 400; transition: transform .25s ease; }
+.faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq details p { margin: 0 0 18px; font-size: 15.5px; line-height: 1.7; color: var(--white-dim); }
+.faq details p b { color: var(--white); font-weight: 600; }
+/* Última chamada (fundo amarelo, título + dois botões) e rodapé */
+.ultima { background: linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%); color: #0F0C06; padding: 40px 20px 80px; text-align: center; }
+.ultima > .claquete { margin: 0 auto 40px; }
+.ultima h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; margin: 0 auto 32px; max-width: 720px; }
+.ultima h2 em { font-style: italic; font-weight: 600; }
+.ultima-botoes { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn-ult { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 250px; text-decoration: none; background: #0A0A08; color: var(--gold); border-radius: 18px; padding: 16px 26px; box-shadow: 0 14px 34px rgba(60,40,5,.35); transition: transform .2s ease; }
+.btn-ult:hover { transform: translateY(-2px); }
+.btn-ult .v { font-family: var(--font-display); font-variant-numeric: lining-nums; font-size: 34px; line-height: 1.1; }
+.btn-ult .o { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--white); }
+.btn-ult.destaque { border: 2px solid var(--gold); }
+.rodape { background: var(--bg-base); color: rgba(245,240,232,.5); text-align: center; font-size: 13px; padding: 34px 20px 44px; line-height: 1.8; }
+.rodape a { color: rgba(245,240,232,.7); }
+@media (max-width: 600px) { .btn-ult { width: 100%; } }
+.halo-topo { position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; background: radial-gradient(ellipse 58% 62% at 50% 40%, #fff 0%, #fff 34%, #E3B65A 66%, #6B4A14 100%); }
+.slogan { font-family: var(--font-display); font-style: normal; font-weight: 600; font-size: clamp(15px, 1.4vw, 18px); line-height: 1.2; letter-spacing: .26em; text-transform: uppercase; margin: 6px 0 26px; filter: drop-shadow(0 0 7px rgba(232,201,106,.75)) drop-shadow(0 0 16px rgba(201,168,76,.45)); background: linear-gradient(180deg, #F7E7A6 0%, #E8C96A 42%, #B98F33 72%, #EFD680 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* Títulos maiores e mais fortes (pedido da Jade, 04/11) */
+h1 { font-size: clamp(40px, 5.2vw, 66px); font-weight: 500; line-height: 1.08; }
+h1 .ouro-h1 { color: var(--gold); font-weight: 500; }
+.problema h2, .mecanismo h2 { font-size: clamp(36px, 5.6vw, 56px); font-weight: 500; }
+.resultados h2, .construir h2, .cronograma h2, .prints h2, .ultima h2, .faq h2 { font-size: clamp(35px, 5.2vw, 52px); font-weight: 500; }
+.oferta-card h2 { font-size: clamp(31px, 4.4vw, 42px); font-weight: 500; }
+section.quem h2 { font-size: clamp(37px, 5.2vw, 52px); font-weight: 500; }
+.garantia h2 { font-size: clamp(32px, 4.4vw, 40px); font-weight: 500; }
+.pilar-txt h3 { font-size: 33px; font-weight: 600; }
+.parada .cartao h3 { font-size: 26px; font-weight: 500; }
+@media (max-width: 600px) { .ultima h2 { font-size: 32px; } }
+h1 .dour-a { color: var(--gold); }
+.big-idea { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(25px, 2.6vw, 33px); line-height: 1.15; color: var(--white); margin: 0 0 16px; }
+.complemento { font-size: clamp(25px, 2.7vw, 34px); line-height: 1.22; font-weight: 500; color: var(--white); margin: 0 0 24px; }
+.complemento b { font-weight: 500; color: var(--gold); }
+.sub { font-size: 17px; line-height: 1.6; color: rgba(245,240,232,.72); }
+.sub strong { color: rgba(245,240,232,.92); font-weight: 500; }
+.parada .cartao .qual { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.presente { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; letter-spacing: .02em; text-transform: none; font-weight: 500; color: #0A0A08; background: linear-gradient(180deg, #EDD27A 0%, #E2C062 45%, #C9A84C 100%); border-radius: 999px; padding: 5px 12px 5px 9px; box-shadow: 0 2px 8px rgba(201,168,76,.45); }
+.presente svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.fecho-etapas { max-width: 640px; margin: 22px auto 0; text-align: center; font-family: var(--font-display); font-size: clamp(25px, 3vw, 32px); line-height: 1.2; font-weight: 500; color: var(--white); }
+.fecho-etapas b { color: var(--gold); font-weight: 500; font-style: italic; }
+.objecao-etapas { max-width: 600px; margin: 18px auto 0; text-align: center; font-size: 17px; line-height: 1.65; color: var(--white-dim); }
+.objecao-etapas b { color: var(--white); font-weight: 600; }
+.nota-grupo { margin: 14px auto 0; max-width: 380px; font-size: 13.5px; line-height: 1.5; color: var(--white-dim); }
+.oferta-card .valor:not(:has(small)) { font-size: 60px; }
+</style>
+<!-- Pixel da Meta (o mesmo do Raio-X) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1324461267723336');fbq('track','PageView');
+document.addEventListener('click',function(e){if(!e.target.closest)return;if(e.target.closest('a[href*="pay.kiwify.com.br"]'))fbq('track','InitiateCheckout');if(e.target.closest('a[href*="chat.whatsapp.com"]'))fbq('track','Lead');});
+</script>
+<style>
+.cronograma .aula1{position:relative;aspect-ratio:16/9;max-width:680px;margin:24px auto 0;border-radius:18px;overflow:hidden;background:#161616;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.aula1 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .capa-video{position:absolute;inset:0;border:0;padding:0;cursor:pointer;background:#161616}
 .capa-video img{width:100%;height:100%;object-fit:cover;display:block}
-.capa-video .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(20,20,20,.82);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.capa-video .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(20,20,20,.82)}
 .capa-video .play::after{content:"";position:absolute;left:31px;top:24px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #C9A84C}
-.video .vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#B9B4AA;font-size:16px;text-align:center;padding:20px}
-.legenda-video{text-align:center;margin:14px 0 44px;font:400 24px/1.2 "Instrument Serif",serif;color:var(--tinta)}
-
-h2{font:400 34px/1.1 "Instrument Serif",serif;color:var(--tinta);margin:0 0 16px;display:flex;align-items:baseline;gap:12px}
-h2 small{font:600 12px/1 "Instrument Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--texto)}
-ol{list-style:none;margin-bottom:38px;border-top:1px solid rgba(20,20,20,.25)}
-li{display:flex;gap:16px;align-items:baseline;padding:15px 4px;border-bottom:1px solid rgba(20,20,20,.25)}
-li .n{font:400 26px/1 "Instrument Serif",serif;color:var(--tinta);min-width:38px}
-li .t{color:var(--tinta);font-weight:500}
-li .t span{display:block;font-weight:400;font-size:16px;color:var(--texto)}
-li.atual{background:rgba(255,255,255,.18);border-radius:10px}
-
-.padrao{border:1px solid rgba(20,20,20,.35);border-radius:16px;padding:18px 16px;text-align:center;margin:0 0 38px;background:rgba(255,255,255,.14)}
-.padrao p{font-size:16px;color:var(--texto);margin-bottom:8px}
-.passos{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;color:var(--tinta);font-weight:600;font-size:17px}
-.passos i{font-style:normal;opacity:.5}
-.cta{background:#161616;color:var(--creme);border-radius:22px;padding:34px 24px;text-align:center;margin-top:10px}
-.cta p{font:400 26px/1.25 "Instrument Serif",serif;margin-bottom:22px}
-.cta p em{color:var(--ouro)}
-.botao{display:inline-block;background:var(--ouro);color:var(--tinta);text-decoration:none;font:600 18px/1 "Instrument Sans",sans-serif;padding:20px 30px;border-radius:999px}
-.botao:hover{background:#E2C878}
-.botao.escuro{background:#161616;color:var(--creme)}
-.botao.escuro:hover{background:#2a2926}
-html{scroll-behavior:smooth}
-.preco{display:block;margin-top:14px;font-size:16px;color:#B9B4AA}
-footer{text-align:center;font-size:14px;margin-top:34px;color:var(--texto)}
+.aula1-leg{text-align:center;margin:12px 0 30px;font-size:18px}
+ol.aulas{list-style:none;max-width:680px;margin:0 auto;padding:0;text-align:left}
+ol.aulas li{display:flex;gap:16px;align-items:baseline;padding:13px 4px;border-bottom:1px solid rgba(10,10,8,.2)}
+ol.aulas li.turno{border:0;padding:22px 4px 6px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:#0A0A08}
+ol.aulas .n{color:#0A0A08;min-width:30px;font-weight:600}
+ol.aulas b{display:block;font-weight:600}
+ol.aulas small{display:block;font-size:16px;opacity:.8}
+</style>
+<style>
+.slogan .para-m{display:block;color:#C9A84C;font-style:italic}
+.passo{padding:64px 20px 40px;color:#0A0A08;text-align:center}
+.passo-rot{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+.passo h2{font-family:var(--font-display);font-weight:300;font-size:clamp(32px,5vw,46px);line-height:1.15;max-width:640px;margin:0 auto 28px}
+ol.passos{list-style:none;max-width:640px;margin:0 auto;padding:0;display:grid;gap:12px;text-align:left}
+ol.passos li{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.55);border:1px solid rgba(10,10,8,.12);border-radius:16px;padding:16px 18px}
+ol.passos .pn{flex:none;width:36px;height:36px;border-radius:50%;background:#0A0A08;color:#E2C062;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:18px}
+ol.passos b{display:block;font-size:19px}
+ol.passos p{margin:2px 0 0;font-size:17px}
+.mini-senha{display:inline-flex;gap:10px;align-items:center;margin-top:10px;background:#fff;border:1px solid rgba(10,10,8,.2);border-radius:10px;padding:6px 6px 6px 12px;font-size:15px}
+.mini-senha b{display:inline;background:#0A0A08;color:#fff;font-size:14px;border-radius:8px;padding:6px 12px}
+.mini-trofeu{display:inline-block;margin-top:10px;background:#0A0A08;color:#E2C062;border-radius:10px;padding:6px 12px;font-size:15px;font-weight:600}
+.passo-fim{margin:22px 0 0;font-size:18px}
+#foto-jade{object-position:52% 50%;filter:sepia(.22) saturate(.82) contrast(1.06) brightness(.94)}
+.halo-topo{display:none}
+@media (max-width:860px){.topo .texto{margin-top:-10px}.topo .foto{height:auto;aspect-ratio:4/5}.topo .foto::after{background:linear-gradient(0deg,var(--bg-base) 0%,rgba(10,10,8,0) 14%),linear-gradient(180deg,rgba(10,10,8,.85) 0%,rgba(10,10,8,0) 16%)}}
+.faixa-preta{background:#0A0A08;color:#F5F1E8;padding:64px 24px;text-align:center}
+.faixa-preta p{max-width:680px;margin:0 auto;font-family:var(--font-display);font-weight:300;font-size:clamp(24px,4vw,34px);line-height:1.35}
+.faixa-preta strong{color:#E2C062;font-weight:400}
+.selo-planner{display:block;text-align:center;margin:0 auto 28px;font-family:var(--font-display);font-style:italic;font-size:22px;letter-spacing:.04em;
+  background:linear-gradient(100deg,#8A6410 0%,#E2C878 30%,#FFF3C4 45%,#C9A84C 60%,#8A6410 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.selo-planner,.problema .selo-planner{background:linear-gradient(100deg,#3A2A06 0%,#6B4E0E 40%,#A07A1C 55%,#3A2A06 100%);-webkit-background-clip:text;background-clip:text}
+.resultados{background:#17140E;color:#F5F0E8;border-bottom:1px solid rgba(201,168,76,.45)}
+.resultados .rotulo,.resultados .dica{color:#C9A84C}
+.resultados h2 em{color:#E2C062}
+.resultados .aluna{border:1px solid rgba(201,168,76,.45);box-shadow:none}
+.resultados .selo-planner{background:linear-gradient(100deg,#8A6410 0%,#E2C878 30%,#FFF3C4 45%,#C9A84C 60%,#8A6410 100%);-webkit-background-clip:text;background-clip:text}
 </style>
 </head>
 <body>
-<main>
-  <p class="rotulo">Workshop Despertando Mentoras</p>
-  <h1>Construa o seu <em>Planner de Negócio Digital 2027</em></h1>
-  <div class="linha-ouro"></div>
-  <p class="intro">O workshop estará <strong>todo disponível na quarta-feira</strong>, editado em aulas, com a liberação das senhas de cada etapa, para você construir o seu Planner de Negócio Digital 2027 sem dificuldade.</p>
 
-  <div class="video">
-    <button class="capa-video" id="capaVideo" aria-label="Assistir à Aula 1 · Abertura do workshop">
-      <img src="capa-aula-01b.jpg" alt="Aula 1 · Abertura do workshop">
-      <span class="play"></span>
-    </button>
+<nav class="barra">
+  <div class="marca">Planner para Mentoras<small>2027</small></div>
+  <a class="barra-btn" href="#oferta">Quero o meu Planner</a>
+</nav>
+
+<header class="topo">
+  <div class="texto">
+    <span class="badge">12 prompts = 1 planner</span>
+    <p class="slogan">Planner para Mentoras <span class="para-m">2027</span></p>
+    <h1>Faça o planner personalizado do seu negócio digital, <em>só colando prompts de IA.</em></h1>
+    <p class="complemento">Tire o seu negócio digital da bagunça de ideias e comece 2027 com <span style="white-space:nowrap">tudo desenhado,</span> <b><span style="white-space:nowrap">do posicionamento</span> <span style="white-space:nowrap">ao funil de vendas.</span></b></p>
+    <ul class="checks">
+      <li>com a <b>inteligência artificial</b> fazendo por você</li>
+      <li>pronto para <b>imprimir</b> e alavancar o seu negócio em <b>2027</b></li>
+    </ul>
+    <a class="cta" href="#oferta"><span class="ponto" aria-hidden="true"></span>Quero o meu Planner 2027</a>
   </div>
-  <p class="legenda-video">Aula 1 · Abertura do workshop</p>
-  <p style="text-align:center;margin:-26px 0 44px"><a class="botao escuro" href="#comprar">Quero fazer meu Planner 2027</a></p>
-
-  <p class="rotulo" style="margin-bottom:16px">As aulas</p>
-  <div class="padrao">
-    <p>Em cada etapa você encontra:</p>
-    <div class="passos"><span>Explicação</span><i>·</i><span>Liberação da senha</span><i>·</i><span>Visualização no Planner</span></div>
+  <div class="foto">
+    <img id="foto-jade" src="jade-planner-amarelo.jpg" alt="Jade Torres">
+    <div class="halo-topo" aria-hidden="true"></div>
   </div>
+</header>
 
-  <h2>Manhã <small>7 aulas</small></h2>
-  <ol>
-    <li class="atual"><span class="n">1</span><span class="t">Abertura do workshop<span>Como usar o cronograma do evento e o Planner</span></span></li>
-    <li><span class="n">2</span><span class="t">Lugar de fala<span>Etapa 1 — encontre a causa que só você pode defender</span></span></li>
-    <li><span class="n">3</span><span class="t">Posicionamento<span>Etapa 2 — escolha a sua fatia e para quem você fala</span></span></li>
-    <li><span class="n">4</span><span class="t">Método autoral<span>Etapa 3 — transforme o seu conhecimento em um caminho</span></span></li>
-    <li><span class="n">5</span><span class="t">Os três produtos<span>Etapa 4 — o que gera movimento, o que sustenta e o que eleva</span></span></li>
-    <li><span class="n">6</span><span class="t">Onboard<span>Etapa 11 — como receber a sua aluna desde o primeiro dia</span></span></li>
-    <li><span class="n">7</span><span class="t">Entrega e depoimentos<span>Etapa 12 — a jornada da aluna e os depoimentos verdadeiros</span></span></li>
+<div class="bloco-amarelo" style="--amarelo:linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%)">
+
+
+<section class="passo" aria-label="Como preencher o seu planner">
+  <p class="passo-rot">passo a passo</p>
+  <h2>Como personalizar o seu <em>Planner para Mentoras 2027</em></h2>
+  <ol class="passos">
+    <li><span class="pn">1</span><div><b>Assista à aula</b><p>Cada etapa tem uma aula curta comigo.</p></div></li>
+    <li><span class="pn">2</span><div><b>Digite a senha</b><p>A senha aparece na aula e libera a etapa.</p><div class="mini-senha"><span>🔒 ••••••</span><b>Abrir</b></div></div></li>
+    <li><span class="pn">3</span><div><b>Responda às perguntas</b><p>Pode escrever ou falar no microfone.</p></div></li>
+    <li><span class="pn">4</span><div><b>Copie o prompt</b><p>As suas respostas já vão dentro dele. Cole na IA.</p></div></li>
+    <li><span class="pn">5</span><div><b>Cole a resposta</b><p>Traga de volta o que a IA escreveu.</p></div></li>
+    <li><span class="pn">6</span><div><b>Pronto!</b><p>A etapa aparece desenhada no seu planner.</p><div class="mini-trofeu">🏆 Etapa concluída!</div></div></li>
   </ol>
-
-  <h2>Tarde <small>7 aulas</small></h2>
-  <ol>
-    <li><span class="n">8</span><span class="t">Linha editorial: as cores do conteúdo<span>Etapa 5 — conteúdos que atraem, provam, aproximam e vendem</span></span></li>
-    <li><span class="n">9</span><span class="t">Cubo Mágico na prática e produção com IA<span>Os 12 temas e a produção de conteúdo do ano</span></span></li>
-    <li><span class="n">10</span><span class="t">Perfil pronto e fixados<span>Etapa 6 — a bio, os destaques e os fixados que vendem por você</span></span></li>
-    <li><span class="n">11</span><span class="t">Oferta e meta de faturamento<span>Etapa 7 — as três ofertas e a conta da sua meta de 2027</span></span></li>
-    <li><span class="n">12</span><span class="t">Funil de vendas e tráfego<span>Etapas 8 e 9 — do anúncio até a venda</span></span></li>
-    <li><span class="n">13</span><span class="t">Comercial<span>Etapa 10 — recepção, relacionamento, convite, oferta e follow-up</span></span></li>
-    <li><span class="n">14</span><span class="t">A Caverna e encerramento<span>O que construímos e os próximos passos</span></span></li>
+  <p class="passo-fim">Repita em cada uma das <b>12 etapas</b>, no seu tempo.</p>
+</section>
+<section class="faixa-preta" aria-label="Os bastidores">
+  <p><strong>Pela primeira vez, vou mostrar fora dos bastidores da minha mentoria</strong> o passo a passo completo, com as <strong>12 etapas da metodologia 12 Semanas no Ar</strong>, que eu usei para conquistar mentoradas em vários estados do Brasil, <strong>sem depender de métricas de rede social.</strong></p>
+</section>
+<section class="cronograma" aria-label="As aulas">
+  <h2>Conheça as etapas que vão <em>construir o seu planner</em></h2>
+  <p class="quando">aula · senha · prompt · planner</p>
+  <div class="aula1"><button class="capa-video" id="capaVideo" aria-label="Assistir à Aula 1"><img src="capa-aula-01c.jpg" alt="Aula 1 · Instruções do planner"><span class="play"></span></button></div>
+  <p class="aula1-leg">Assista à Aula 1 gratuitamente</p>
+  <ol class="aulas">
+    <li><span class="n">01</span><span class="t"><b>Instruções do planner</b><small>Como usar o seu planner, etapa por etapa</small></span></li>
+    <li><span class="n">02</span><span class="t"><b>Lugar de fala</b><small>Etapa 1 — a causa que só você pode defender</small></span></li>
+    <li><span class="n">03</span><span class="t"><b>Posicionamento</b><small>Etapa 2 — a sua fatia e para quem você fala</small></span></li>
+    <li><span class="n">04</span><span class="t"><b>Método autoral</b><small>Etapa 3 — o seu conhecimento vira um caminho</small></span></li>
+    <li><span class="n">05</span><span class="t"><b>Os três produtos</b><small>Etapa 4 — o que gera movimento, o que sustenta e o que eleva</small></span></li>
+    <li><span class="n">06</span><span class="t"><b>Onboard</b><small>Etapa 11 — como receber a sua aluna desde o primeiro dia</small></span></li>
+    <li><span class="n">07</span><span class="t"><b>Entrega e depoimentos</b><small>Etapa 12 — a jornada da aluna e os depoimentos verdadeiros</small></span></li>
+    <li><span class="n">08</span><span class="t"><b>Linha editorial: as cores do conteúdo</b><small>Etapa 5 — conteúdos que atraem, provam, aproximam e vendem</small></span></li>
+    <li><span class="n">09</span><span class="t"><b>Cubo Mágico na prática e produção com IA</b><small>Os 12 temas e o conteúdo do ano inteiro</small></span></li>
+    <li><span class="n">10</span><span class="t"><b>Perfil pronto e fixados</b><small>Etapa 6 — a bio, os destaques e os fixados que vendem por você</small></span></li>
+    <li><span class="n">11</span><span class="t"><b>Oferta e meta de faturamento</b><small>Etapa 7 — as três ofertas e a conta da sua meta de 2027</small></span></li>
+    <li><span class="n">12</span><span class="t"><b>Funil de vendas e tráfego</b><small>Etapas 8 e 9 — do anúncio até a venda</small></span></li>
+    <li><span class="n">13</span><span class="t"><b>Comercial</b><small>Etapa 10 — recepção, relacionamento, convite, oferta e follow-up</small></span></li>
+    <li><span class="n">14</span><span class="t"><b>Conclusão do planner</b><small>O que construímos e os próximos passos</small></span></li>
   </ol>
+</section>
+</div>
 
-  <div class="cta" id="comprar">
-    <p>Pronta para desenhar o seu <em>2027</em>?</p>
-    <a class="botao" href="https://pay.kiwify.com.br/1V9u3XO" target="_blank" rel="noopener">Quero fazer meu Planner 2027</a>
-    <span class="preco">Gravação completa + materiais · R$27</span>
+<section class="resultados" aria-label="Resultados das mentoradas">
+  <p class="selo-planner">Planner para Mentoras</p>
+
+  <p class="rotulo">mentoradas pelo Brasil</p>
+  <h2>Elas tiraram o projeto <span style="white-space:nowrap">da bagunça de ideias</span><br>e <em>colocaram no ar</em></h2>
+  <div class="faixa-alunas">
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/jamille-capa-video.jpg" alt="Jamille Secchi"><figcaption><span class="quem">Jamille Secchi · SC</span><span class="fez">de zero vendas a <b>+&nbsp;de&nbsp;R$&nbsp;100 mil</b> no digital</span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/maze-capa-video.jpg" alt="Mazé Araújo"><figcaption><span class="quem">Mazé Araújo · AC</span><span class="fez">investiu R$&nbsp;197 e faturou <b>R$&nbsp;9.600</b></span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/kelen-capa-video.jpg" alt="Kelen Cristina"><figcaption><span class="quem">Kelen Cristina · GO</span><span class="fez">da sessão de R$&nbsp;150 a uma <b>mentoria de R$&nbsp;2.497</b></span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/kennya-capa-video.jpg" alt="Kennya Gralha"><figcaption><span class="quem">Kennya Gralha · RN</span><span class="fez">um <b>livro lançado</b> na Bienal do Rio</span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/flavia-capa-video.jpg" alt="Flávia Pigatti"><figcaption><span class="quem">Flávia Pigatti · PA</span><span class="fez">de personal organizer a <b>mentora</b>, com o método Casa com Significado</span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/daniella-capa-video.jpg" alt="Daniella Reis"><figcaption><span class="quem">Daniella Reis · PR</span><span class="fez">o próprio método: <b>O Castelo</b></span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/eliene-capa-video.jpg" alt="Eliene Carvalho"><figcaption><span class="quem">Eliene Carvalho</span><span class="fez">dos desafios de R$&nbsp;130 a uma <b>comunidade de R$&nbsp;1.297</b></span></figcaption></figure>
+      <figure class="aluna"><img src="../despertandomentoras/fotos/alunas/luziane-capa-video.jpg" alt="Luziane Mendes"><figcaption><span class="quem">Luziane Mendes</span><span class="fez">de fisioterapeuta a <b>mentora</b> dos próprios pacientes</span></figcaption></figure>
   </div>
+  <p class="dica">arraste para o lado →</p>
+  <div class="leva-oferta"><a class="cta" href="#oferta"><span class="ponto" aria-hidden="true"></span>Quero o meu Planner 2027</a></div>
+</section>
 
-  <footer>Caverna · Jade Torres</footer>
-</main>
+<section class="mecanismo" aria-label="A ordem certa">
+  <div class="col">
+    <h2>Te ensinaram a começar <span style="white-space:nowrap">no digital <em>pelo fim.</em></span></h2>
+    <p class="lead">Você abre o Instagram, <span class="ouro">posta, posta, posta</span> e espera vender.<br>Só que a venda depende de <b>um caminho orquestrado.</b><br>Esse caminho depende de <b>uma oferta bem definida.</b><br>E a oferta depende de <b>um método ancorado em um posicionamento claro.</b></p>
+    <div class="ordens">
+      <div class="ordem errada amarelo">
+        <div class="cab"><span class="x-verm">✕</span> como te ensinaram</div>
+        <div class="barras">
+          <div class="barra-o">Abre um Instagram</div>
+          <div class="barra-o">Produz conteúdo</div>
+          <div class="barra-o">Engaja o perfil</div>
+          <div class="barra-o">Tenta vender</div>
+        </div>
+      </div>
+    </div>
+    <p class="fecho">Quando a base está firme, cada post tem direção e cada anúncio leva para uma oferta que faz sentido. <b>É essa ordem que eu abro com você nas aulas.</b></p>
+    <p class="objecao-etapas">E antes que você ache que é informação demais, saiba que você vai receber <b>12 atividades prontas para copiar e colar na sua inteligência artificial</b> e desenvolver o seu projeto sem quebrar a cabeça para organizar as ideias.</p>
+  </div>
+</section>
+
+<div class="bloco-amarelo solo" style="--amarelo:linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%)">
+<section class="problema amarelo" id="problema" style="--destaque:#0A0A08;--amarelo:linear-gradient(180deg, #EDD27A 0%, #E2C062 35%, #C9A84C 75%, #B08F38 100%)" aria-label="O problema">
+  <p class="selo-planner">Planner para Mentoras</p>
+  <h2>Você tem <strong>autoridade</strong> de sobra no assunto.<br><em>O que falta é <span style="white-space:nowrap">transformá-la</span> <span style="white-space:nowrap">em um <strong>negócio</strong>.</span></em></h2>
+  <p class="lista"><span>São anos de experiência,</span> <span>ideias anotadas no celular,</span> <span>cursos na gaveta,</span> <span>posts sem estratégia e um</span> <span>projeto que vive na sua cabeça,</span> <span>mas nunca vai ao ar.</span></p>
+  <p class="virada">Não é falta de capacidade.<br><b>É falta de um caminho <span style="white-space:nowrap">simples e prático.</span></b></p>
+</section>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<section class="prints" aria-label="Mensagens das mentoradas">
+  <h2>Nas palavras <em>delas</em></h2>
+  <div class="faixa-prints">
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-02.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-03.jpg" alt="Mensagem de mentorada para a Jade"><img src="../despertandomentoras/fotos/depoimentos/print-05.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-04.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-flavia.jpg" alt="Mensagem de mentorada para a Jade"><img src="../despertandomentoras/fotos/depoimentos/print-07.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-06.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-maze-vendas.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-01.jpg" alt="Mensagem de mentorada para a Jade"><img src="../despertandomentoras/fotos/depoimentos/print-10.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-daisy.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-eliene.jpg" alt="Mensagem de mentorada para a Jade"><img src="../despertandomentoras/fotos/depoimentos/print-11.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-08.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-monique.jpg" alt="Mensagem de mentorada para a Jade"></div>
+    <div class="slide"><img src="../despertandomentoras/fotos/depoimentos/print-13.jpg" alt="Mensagem de mentorada para a Jade"><img src="../despertandomentoras/fotos/depoimentos/print-jamille.jpg" alt="Mensagem de mentorada para a Jade"></div>
+  </div>
+  <p class="dica">arraste para o lado →</p>
+</section>
+
+<section class="oferta" id="oferta" aria-label="Oferta">
+  <div class="oferta-card destaque">
+    <p class="nome">Planner para Mentoras 2027</p>
+    <h2>Desenhe o seu 2027 <em><span style="white-space:nowrap">no seu tempo</span></em></h2>
+    <ul class="checks">
+      <li><span><b>14 aulas gravadas</b>, com acesso por 1 ano</span></li>
+      <li><span><b>O Planner para Mentoras 2027</b>: 12 etapas que viram o seu planner para imprimir</span></li>
+      <li><span><b>Prompts prontos</b> em cada etapa: <b>a IA faz por você</b>, a partir das suas respostas</span></li>
+      <li><span><b>12 senhas</b> liberadas nas aulas, uma para cada etapa</span></li>
+      <li><span><b>Os slides</b> das aulas</span></li>
+    </ul>
+    <p class="rotulo-preco">tudo isso por</p>
+    <p class="valor"><small>R$</small>27</p>
+    <a class="cta" href="https://pay.kiwify.com.br/1V9u3XO"><span class="ponto" aria-hidden="true"></span>Quero o meu Planner 2027</a>
+  </div>
+</section>
+
+<section class="quem" aria-label="Quem é a Jade">
+  <div class="quem-wrap">
+    <div class="quem-foto"><img src="../despertandomentoras/fotos/jade-vestido-branco-pintura.jpg" alt="Jade Torres"></div>
+    <div>
+      <p class="etiqueta">a sua mentora</p>
+      <h2>Quem é <em>Jade Torres</em></h2>
+      <p class="lead">Mentora especialista em Branding Editorial e Metodologia Autoral.</p>
+      <p>Antes do digital, passou <b>mais de 10 anos</b> à frente da sua cozinha industrial, no ramo de alimentação. Chegou a <b>40 funcionários</b>, 13 contratos em paralelo com construtoras de vários estados junto à Vale, <b>R$&nbsp;2,5 milhões de faturamento</b> no ano da ampliação do porto de Ponta da Madeira, no Maranhão, e mais de 30 mil refeições por mês saindo das suas unidades.</p>
+      <p>Em 2021, recomeçou do zero e se reinventou no digital. Em 2023, montou a primeira turma de mentoria para mentoras e construiu a Caverna das Guerreiras. Hoje tem um negócio com previsibilidade de vendas, <b>que não depende do Instagram para faturar</b>, e já acompanhou <b>mais de 200 mulheres</b>.</p>
+      <p class="frase">“Queimei os barcos no offline para construir a ponte no online.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="garantia" aria-label="Garantia">
+  <div class="garantia-card">
+    <div class="escudo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></div>
+    <h2>Garantia de <em>satisfação</em></h2>
+    <p>Você tem <b>7 dias</b> para assistir às aulas. Se não estiver de acordo com a promessa desta página, basta pedir: <b>devolvemos 100% do seu valor.</b> Sem burocracia, sem risco para você.</p>
+  </div>
+</section>
+
+<section class="faq" aria-label="Perguntas frequentes">
+  <h2>Perguntas <em>frequentes</em></h2>
+  <div class="faq-lista">
+    <details><summary>Como eu assisto?</summary><p>Logo depois da compra, você recebe o acesso às <b>14 aulas gravadas</b> e ao Planner. Assiste quando quiser, no celular ou no computador, <b>por 1 ano</b>.</p></details>
+    <details><summary>Como sei se é para mim?</summary><p>Se você quer organizar um projeto no digital que <b>vende o seu conhecimento através de mentorias e infoprodutos</b>, com a sua própria metodologia, de forma autoral, é para você.</p></details>
+    <details><summary>Preciso ter muitos seguidores?</summary><p>Não. Você <b>nem precisa ter Instagram</b>. Pode abrir depois, com o seu projeto já desenhado.</p></details>
+    <details><summary>Preciso saber usar inteligência artificial?</summary><p>Não. Cada etapa tem um <b>prompt pronto</b>: você responde às perguntas, copia e cola no ChatGPT ou no Claude, e <b>a IA faz por você</b>. O <b>plano pago</b> da IA é o mais indicado.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem <b>7 dias</b> para assistir. Se não estiver de acordo com a promessa desta página, <b>devolvemos 100% do valor</b>.</p></details>
+  </div>
+</section>
+
+<section class="ultima" aria-label="Última chamada">
+  <p class="selo-planner">Planner para Mentoras</p>
+  <h2><span style="white-space:nowrap">Vem comigo</span> <span style="white-space:nowrap">tirar o seu projeto</span> <span style="white-space:nowrap">do mundo das ideias</span> <span style="white-space:nowrap">e <em>colocar no ar</em></span></h2>
+  <div class="ultima-botoes">
+    <a class="btn-ult destaque" href="https://pay.kiwify.com.br/1V9u3XO"><span class="v">R$&nbsp;27</span><span class="o">Quero o meu Planner 2027</span></a>
+  </div>
+</section>
+
+<footer class="rodape">Planner para Mentoras 2027 · Caverna das Guerreiras · Jade Torres<br><a href="../despertandomentoras/termos-de-uso.html" target="_blank" rel="noopener">Termos de uso</a> · <a href="https://jadettorress-caverna.github.io/politicadeprivacidade/" target="_blank" rel="noopener">Política de privacidade</a></footer>
+
+
 <script>
-document.getElementById('capaVideo').addEventListener('click',function(){
-  var f=document.createElement('iframe');
-  f.src='https://www.youtube.com/embed/5kyNKhqE-TM?rel=0&autoplay=1';
-  f.title='Aula 1 · Abertura do workshop';
-  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-  f.allowFullscreen=true;
-  this.replaceWith(f);
-});
+(function(){
+  var el=document.querySelector('.ordem.errada'); if(!el) return;
+  if(!('IntersectionObserver' in window)){ el.classList.add('visivel'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ el.classList.add('visivel'); io.disconnect(); } }); },{threshold:.35});
+  io.observe(el);
+})();
+</script>
+<script>
+(function(){
+  var t=document.querySelector('.trilha-linha'); if(!t) return;
+  var fill=t.querySelector('.trilha-fill'), nos=[].slice.call(t.querySelectorAll('.parada .no'));
+  function upd(){
+    var r=t.getBoundingClientRect(), alvo=window.innerHeight*0.6;
+    var p=Math.max(0,Math.min(r.height, alvo-r.top));
+    fill.style.height=p+'px';
+    nos.forEach(function(n){ var nr=n.getBoundingClientRect(); var c=nr.top+nr.height/2-r.top; n.classList.toggle('acesa', c<=p); });
+  }
+  window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();
+})();
+</script>
+<script>
+document.getElementById('capaVideo').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/tRsmwDcqcgg?rel=0&autoplay=1';f.title='Aula 1 · Instruções do planner';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;this.replaceWith(f)});
 </script>
 </body>
 </html>
