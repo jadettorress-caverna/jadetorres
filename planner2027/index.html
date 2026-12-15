@@ -427,6 +427,27 @@ ol.passos p{margin:2px 0 0;font-size:17px}
 .resultados .aluna{border:1px solid rgba(201,168,76,.45);box-shadow:none}
 .resultados .selo-planner{background:linear-gradient(100deg,#8A6410 0%,#E2C878 30%,#FFF3C4 45%,#C9A84C 60%,#8A6410 100%);-webkit-background-clip:text;background-clip:text}
 </style>
+<style id="paleta-vinho">
+/* paleta da capa nova: só as partes escuras viram vinho; os blocos dourados e as capas das aulas ficam iguais */
+:root{--bg-base:#1B0207}
+body{background:#1B0207}
+.topo{background:radial-gradient(60% 70% at 12% 10%,rgba(122,6,28,.55),transparent 70%),#1B0207}
+.topo h1{font-weight:600;text-transform:uppercase;line-height:1.04;letter-spacing:.005em;background:linear-gradient(180deg,#FFF0B8 0%,#F0C766 38%,#C98A2B 70%,#F3D07A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.topo h1 em{display:block;text-transform:none;font-style:italic;font-weight:600;color:transparent;background:linear-gradient(180deg,#FFF6D6 0%,#F3D48A 50%,#D59C3C 100%);-webkit-background-clip:text;background-clip:text;padding-bottom:.14em}
+.topo .badge{border:1.5px solid #E2A94A;background:rgba(27,2,7,.6);color:#F6D98F;box-shadow:0 0 16px rgba(255,140,50,.35),inset 0 0 10px rgba(255,140,50,.12)}
+.topo .complemento{font-style:italic;color:#FFF7EA}
+#foto-jade{filter:none;object-position:40% 20%}
+.barra{background:rgba(27,2,7,.94)}
+.topo .foto{background:none}
+@media (min-width:861px){.topo .foto::after{background:linear-gradient(0deg,#1B0207 0,rgba(27,2,7,0) 14%)}}
+@media (max-width:860px){.topo .foto{aspect-ratio:640/740;width:100%;max-width:560px;margin:0 auto}.topo .foto::after{background:linear-gradient(0deg,#1B0207 0,rgba(27,2,7,0) 18%)}#foto-jade{object-position:50% 0}}
+@media (min-width:561px) and (max-width:860px){.topo .foto{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 86%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 86%,transparent 100%)}}
+@media (min-width:861px){#foto-jade{object-position:0 20%}}
+.topo .checks li{padding-left:1.5em;text-indent:-1.5em}
+.faixa-preta{background:radial-gradient(70% 120% at 50% 0,#5A0716,transparent 75%),#1B0207}
+.resultados{background:#26040B}
+.oferta .oferta-card.destaque{background:#1B0207}
+</style>
 </head>
 <body>
 
@@ -437,10 +458,10 @@ ol.passos p{margin:2px 0 0;font-size:17px}
 
 <header class="topo">
   <div class="texto">
-    <span class="badge">12 prompts = 1 planner</span>
-    <p class="slogan">Planner para Mentoras <span class="para-m">2027</span></p>
-    <h1>Faça o planner personalizado do seu negócio digital, <em>só colando prompts de IA.</em></h1>
-    <p class="complemento">Tire o seu negócio digital da bagunça de ideias e comece 2027 com <span style="white-space:nowrap">tudo desenhado,</span> <b><span style="white-space:nowrap">do posicionamento</span> <span style="white-space:nowrap">ao funil de vendas.</span></b></p>
+    <span class="badge">✦ 12 prompts de IA = 1 planner</span>
+    <p class="slogan">Planner para Mentoras</p>
+    <h1>O planner da mentora <em>que quer um negócio.</em></h1>
+    <p class="complemento">Organize seu negócio digital, <span style="white-space:nowrap">do posicionamento</span> <span style="white-space:nowrap">ao funil de vendas.</span></p>
     <ul class="checks">
       <li>com a <b>inteligência artificial</b> fazendo por você</li>
       <li>pronto para <b>imprimir</b> e alavancar o seu negócio em <b>2027</b></li>
@@ -448,7 +469,7 @@ ol.passos p{margin:2px 0 0;font-size:17px}
     <a class="cta" href="#oferta"><span class="ponto" aria-hidden="true"></span>Quero o meu Planner 2027</a>
   </div>
   <div class="foto">
-    <img id="foto-jade" src="jade-planner-amarelo.jpg" alt="Jade Torres">
+    <picture><source media="(min-width:861px)" srcset="jade-planner-mentoras-pc.jpg"><img id="foto-jade" src="jade-planner-mentoras-cel.jpg" alt="Jade Torres"></picture>
     <div class="halo-topo" aria-hidden="true"></div>
   </div>
 </header>
