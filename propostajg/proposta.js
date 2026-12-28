@@ -1,6 +1,6 @@
   // ---- ajuste aqui ----
-  const WHATS_KADNA = '5599984300711'; // 03/11: WhatsApp da Kadna (99) 98430-0711
-  const MSG_KADNA = 'Olá! Vi a proposta da Jornada da Guerreira e quero saber como entrar no programa.';
+  const WHATS_JADE = '5598999012270'; // 28/12: WhatsApp da Jade, a pedido dela (antes ia para a Kadna)
+  const MSG_WHATS = 'Olá! Vi a proposta da Jornada da Guerreira e quero saber como entrar no programa.';
   const LINK_APLICACAO = '';   // link da aplicação (versão da bio) — a definir
   const VERSAO = '?v=20261103-14'; // troque quando regravar um áudio
 
@@ -14,7 +14,7 @@
   document.querySelectorAll('.modo button').forEach(b => b.addEventListener('click', () => aplicarModo(b.dataset.modo)));
 
   const btW = document.getElementById('btWhats');
-  if (WHATS_KADNA) btW.href = 'https://api.whatsapp.com/send?phone=' + WHATS_KADNA + '&text=' + encodeURIComponent(MSG_KADNA);
+  if (WHATS_JADE) btW.href = 'https://api.whatsapp.com/send?phone=' + WHATS_JADE + '&text=' + encodeURIComponent(MSG_WHATS);
   // o botão do topo desce até o botão do convite, que fica no meio da tela
   document.querySelector('.botao-topo').addEventListener('click', e => { e.preventDefault(); btW.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
   if (LINK_APLICACAO) document.getElementById('btAplicacao').href = LINK_APLICACAO;
