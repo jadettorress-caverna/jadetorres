@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caverna Class · Jade Torres</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#0B0F1A;--fundo2:#111728;--cor:#2B62E3;--viva:#8FB2FF;--sobre:#fff;--claro:#F5F0E8;--apoio:#C9C8CC;--fio:rgba(143,178,255,.28);
+  --titulo:'Cormorant Garamond',Georgia,serif;--texto:'Montserrat','Segoe UI',sans-serif}
+[data-cor=ambar]{--fundo:#1C130A;--fundo2:#291C0F;--luz:#6B4A1A;--luz2:#3A270F;--cor:#E2A03C;--viva:#F0BC68;--sobre:#1A1206;--apoio:#DCD2C2;--fio:rgba(240,188,104,.3)}
+[data-fundo=marrom]{--fundo:#2E1F12;--fundo2:#3C2A19;--luz:#94682F;--luz2:#573C1D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--claro);font:500 18px/1.6 var(--texto);overflow-x:hidden;font-variant-numeric:lining-nums}
+h1,h2,p,ul,ol{margin:0;padding:0}
+br.pc{display:none}
+.dentro{width:min(100% - 44px,1080px);margin-inline:auto}
+
+/* topo */
+header{background:radial-gradient(ellipse 130% 420px at 50% 230px,var(--luz) 0%,var(--luz2) 45%,transparent 100%)}
+.palco{position:relative;height:598px;overflow:hidden;isolation:isolate}
+/* Assinatura Caverna Class: "Caverna" âmbar atrás, "Class" claro na frente, as duas sobre a foto */
+.marca{position:absolute;z-index:1;left:0;right:0;bottom:0;text-align:center;font:700 84px/1 var(--titulo);height:1.6em;text-shadow:0 2px 24px rgba(20,12,4,.8)}
+.marca span{position:absolute;left:0;right:0;top:0;color:var(--cor);letter-spacing:-.015em}
+.marca em{position:absolute;left:0;right:0;top:.56em;font-size:1.12em;font-weight:600;color:var(--claro);padding-left:.8em}
+.yt{display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:12px;font:700 20px/1 var(--texto);color:var(--claro)}
+.yt svg{width:40px;height:28px;flex:none}
+.movimento{padding-top:22px;text-align:center;font:600 14px/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--claro)}
+.palco img{position:absolute;left:50%;top:52px;height:470px;transform:translateX(-50%);-webkit-mask-image:linear-gradient(#000 80%,rgba(0,0,0,.45) 91%,transparent 100%);mask-image:linear-gradient(#000 80%,rgba(0,0,0,.45) 91%,transparent 100%)}
+.chamada{text-align:center;position:relative;margin-top:26px;padding-bottom:64px}
+h1{font:600 41px/1.08 var(--titulo);text-wrap:balance}
+h1 em{color:var(--viva)}
+.sub{margin:18px auto 0;max-width:560px;color:var(--apoio)}
+.sub b{color:var(--claro);font-weight:600}
+.aula{margin:28px auto 0;max-width:560px;border:1px solid var(--fio);background:var(--fundo2);border-radius:20px;padding:24px 20px 22px}
+.quando{font-weight:700;font-size:17px;color:var(--viva)}
+.tema{font:600 29px/1.15 var(--titulo);margin:8px 0 20px}
+.botao{display:flex;align-items:center;justify-content:center;min-height:62px;padding:14px 20px;border-radius:14px;background:var(--cor);color:var(--sobre);font:700 18px/1.25 var(--texto);text-decoration:none;text-align:center;transition:filter .15s}
+.botao:hover{filter:brightness(1.12)}
+.botao:focus-visible{outline:3px solid var(--claro);outline-offset:3px}
+.nota{margin-top:14px;font-size:16px;line-height:1.5;color:var(--apoio)}
+
+/* para você */
+.voce{background:#F5ECDD;color:#2E1D0C;padding:68px 0}
+h2{font:600 38px/1.1 var(--titulo)}
+.voce ul{list-style:none;margin-top:26px}
+.voce li{padding:18px 0;border-top:1px solid rgba(46,29,12,.22);font-size:19px;font-weight:500;line-height:1.5}
+.voce .fecho{margin-top:26px;font:italic 700 31px/1.2 var(--titulo);color:#8F5A10}
+
+/* como funciona */
+.como{padding:64px 0}
+.como ol{list-style:none;counter-reset:p;margin-top:28px;display:grid;gap:26px}
+.como li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:4px 16px}
+.como li::before{content:counter(p);grid-row:span 2;font:600 52px/.9 var(--titulo);color:var(--viva)}
+.como b{font-size:20px;line-height:1.35}
+.como span{color:var(--apoio)}
+
+/* historia */
+.jade{background:var(--cor);color:var(--sobre);border-radius:34px 34px 0 0;padding-top:58px;overflow:hidden}
+.jade h2{font-size:46px;line-height:1}
+.jade p{margin-top:18px;font-size:18px}
+.retrato{position:relative;margin:36px auto 0;padding-bottom:48px;width:min(100%,430px)}
+.retrato img{display:block;width:100%;height:auto;border-radius:24px}
+
+/* fim */
+.fim{padding:64px 0 40px;text-align:center}
+.fim .botao{max-width:460px;margin:26px auto 0}
+footer{padding:26px 0 40px;text-align:center;font-size:15px;color:var(--apoio)}
+footer a{color:inherit}
+
+
+@media(min-width:820px){
+  .marca{font-size:130px}
+  br.pc{display:inline} br.cel{display:none}
+  .palco{height:786px}.palco img{height:600px;top:58px}
+  h1{font-size:62px}.sub{font-size:20px}
+  .voce .dentro,.jade .dentro{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  h2{font-size:52px}.jade h2{font-size:64px}
+  .voce ul{margin-top:0}
+  .como ol{grid-template-columns:repeat(3,1fr);gap:36px}
+  .como li{grid-template-columns:1fr}
+  .jade .dentro{align-items:end}.jade .hist{padding-bottom:64px;align-self:center}
+  .retrato{margin-top:0;padding-bottom:58px}
+}
+</style>
+</head>
+<body data-cor="ambar" data-fundo="canal">
+
+<header>
+  <div class="palco" id="palco">
+    <p class="movimento">Despertando Mentoras</p>
+    <img src="fotos/jade-topo-cabelo-medio.webp" alt="Jade Torres sorrindo">
+    <div class="marca" role="img" aria-label="Caverna Class"><span>Caverna</span><em>Class</em></div>
+  </div>
+  <div class="chamada">
+    <div class="dentro">
+      <h1>Para começar<br class="cel"> a vender seu<br> conhecimento<br class="cel"> no digital,<br> <em>você não precisa<br> de uma mentoria<br class="cel"> caríssima.</em></h1>
+      <p class="sub">Toda quarta, às 15h,<br class="cel"> uma <b>aula gratuita no YouTube</b><br> para a mulher que vende,<br> ou quer vender, o que sabe.</p>
+      <div class="aula">
+        <p class="yt"><svg aria-hidden="true" viewBox="0 0 68 48"><rect width="68" height="48" rx="13" fill="#F00"/><path d="M25 11.5v25l22-12.5z" fill="#fff"/></svg>YouTube</p>
+        <p class="quando">Estreia: quarta, 13/01, às 15h</p>
+        <p class="tema">Funil de Quiz:<br>o que é e como ele<br class="cel"> vende por você</p>
+        <a class="botao" href="https://chat.whatsapp.com/F8rwQudPuN134vM6euhduO" target="_blank" rel="noopener" data-grupo-wa>Quero receber a aula</a>
+        <p class="nota">Você entra no grupo do WhatsApp<br>e recebe o link da aula por lá.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="voce">
+  <div class="dentro">
+    <h2>Esta aula é<br>para você que</h2>
+    <div>
+      <ul>
+        <li>vende, ou quer vender,<br class="cel"> o que sabe pela internet</li>
+        <li>cansou de promessas mirabolantes</li>
+        <li>não quer depender<br class="cel"> de métricas de rede social</li>
+      </ul>
+      <p class="fecho">Com a IA, você consegue<br>criar sozinha.</p>
+    </div>
+  </div>
+</section>
+
+<section class="como">
+  <div class="dentro">
+    <h2>Como funciona</h2>
+    <ol>
+      <li><b>Entre no grupo</b><span>Toque no botão e entre no grupo do WhatsApp. É&nbsp;gratuito.</span></li>
+      <li><b>Receba o link</b><span>Na quarta, às 15h, o link da aula chega no grupo.</span></li>
+      <li><b>Inscreva-se no canal</b><span>O link do YouTube está na descrição do grupo.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="jade">
+  <div class="dentro">
+    <div class="hist">
+      <h2>Olá!<br>Aqui é a Jade.</h2>
+      <p>Antes do digital, passei mais de 10&nbsp;anos à frente da minha cozinha industrial.</p>
+      <p>Em 2021, recomecei do zero na internet. Em 2023, montei a minha primeira turma de mentoria para mentoras.</p>
+      <p>Hoje tenho um negócio que não depende do Instagram para faturar. E toda quarta vou mostrar, no YouTube, como você cria o seu com a IA.</p>
+    </div>
+    <div class="retrato">
+      <img src="fotos/jade-blazer-cabelo-medio.webp" alt="Jade Torres de blazer claro, sorrindo">
+    </div>
+  </div>
+</section>
+
+<section class="fim">
+  <div class="dentro">
+    <h2>Te espero na quarta,<br>13/01, às 15h.</h2>
+    <a class="botao" href="https://chat.whatsapp.com/F8rwQudPuN134vM6euhduO" target="_blank" rel="noopener" data-grupo-wa>Quero receber a aula</a>
+    <p class="nota">Aula gratuita, no YouTube.</p>
+  </div>
+</section>
+<footer class="dentro">Portal Caverna · Jade Torres<br><a href="https://jadettorress-caverna.github.io/politicadeprivacidade/" target="_blank" rel="noopener">Política de privacidade</a></footer>
+
+</body>
+</html>
